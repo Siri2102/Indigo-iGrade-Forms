@@ -1,0 +1,36 @@
+# Java
+*.class
+*.log
+
+# Eclipse
+/.project
+/.classpath
+/.settings/
+
+# IntelliJ
+/.idea/
+*.iml
+
+# Mac System files
+.DS_Store
+
+# Node modules
+node_modules/
+
+# Appium screenshots
+screenshots/
+
+# Test output folders
+test-output/
+surefire-reports/
+extent-report/
+
+# Appium / Selenium temp files
+tmp/
+
+# iOS build folders
+ios/Pods/
+ios/build/
+
+# Android build folders
+android/build/

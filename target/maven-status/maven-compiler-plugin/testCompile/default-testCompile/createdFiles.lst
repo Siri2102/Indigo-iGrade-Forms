@@ -1,0 +1,5 @@
+base/BaseClass.class
+flows/GradingFlow.class
+pageObjectRepo/GradingModule.class
+pageObjectRepo/LoginPage.class
+utilities/AppiumConfigReader.class
